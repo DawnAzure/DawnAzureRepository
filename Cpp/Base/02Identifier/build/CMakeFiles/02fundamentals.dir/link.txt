@@ -1,0 +1,3 @@
+D:\Software\System\DevTool\CMake\bin\cmake.exe -E rm -f CMakeFiles\02fundamentals.dir/objects.a
+D:\Software\System\DevTool\mingw64\bin\ar.exe qc CMakeFiles\02fundamentals.dir/objects.a @CMakeFiles\02fundamentals.dir\objects1.rsp
+D:\Software\System\DevTool\mingw64\bin\c++.exe -g -Wl,--whole-archive CMakeFiles\02fundamentals.dir/objects.a -Wl,--no-whole-archive -o 02fundamentals.exe -Wl,--out-implib,lib02fundamentals.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\02fundamentals.dir\linkLibs.rsp

@@ -1,0 +1,3 @@
+D:/Users/Astral/Documents/Administrator/WorkDirectory/DevOps/Development/Code/Cpp/single_cpp/build/CMakeFiles/hello.dir
+D:/Users/Astral/Documents/Administrator/WorkDirectory/DevOps/Development/Code/Cpp/single_cpp/build/CMakeFiles/edit_cache.dir
+D:/Users/Astral/Documents/Administrator/WorkDirectory/DevOps/Development/Code/Cpp/single_cpp/build/CMakeFiles/rebuild_cache.dir
