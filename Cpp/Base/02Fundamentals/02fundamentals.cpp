@@ -46,14 +46,39 @@ int main() {
     // cout << "Character: " << charVar << endl; 
 
 
-    wchar_t wideCharVar = L'好'; // Wide character data type
-    wcout << L"Wide Character: " << wideCharVar << endl; // Output: Wide Character: 好
+    // wchar_t wideCharVar = L'好'; // Wide character data type
+    // wcout << L"Wide Character: " << wideCharVar << endl; // Output: Wide Character: 好
 
     // double distance = 45E12; // Double data type with scientific notation
     // cout << "Distance: " << distance << endl; // Output: Distance: 4
     
 
 
+    // 06 Unsigned char data type
+    
+/*     unsigned char unsignedChar1 = 255; // Unsigned char data type
+    unsigned char unsignedChar2 = 97; // Unsigned char data type
+
+
+    // cout << "Unsigned Char: " << static_cast<int>(unsignedChar) << endl;
+    
+    cout << "Unsigned Char: " << unsignedChar1 << endl; // Output: Unsigned Char:  (255 in extended ASCII may not display correctly in all consoles)
+    cout << "Unsigned Char: " << unsignedChar2 << endl; // Output: Unsigned Char: a (97 in ASCII)
+ */
+
+
+
+/*     // short shortVar = 32767; // Short data type
+    short shortVar = 2147483647; // Short data type
+    cout << "Short: " << shortVar << endl; // Output: Short:
+ */
+
+    
+/*     short int shortIntVar = 32767; // Short int data type
+    cout << "Short Int: " << shortIntVar << endl; // Output: Short Int: 32767 */
+    
+
+    long double 
 
 
 
